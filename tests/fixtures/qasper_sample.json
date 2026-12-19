@@ -1,0 +1,99 @@
+{
+  "sample-0001": {
+    "title": "A Made-Up Paper for Tests",
+    "abstract": "This record is invented for unit tests and is not from QASPER.",
+    "full_text": [
+      {
+        "section_name": "Introduction",
+        "paragraphs": [
+          "We study sentence classification with small models.",
+          "Prior work relies on large pretrained encoders."
+        ]
+      },
+      {
+        "section_name": "Experiments",
+        "paragraphs": [
+          "We compare against BERT and RoBERTa baselines.",
+          "",
+          "Our model improves F1 by 2.4 points on the test set."
+        ]
+      },
+      {
+        "section_name": null,
+        "paragraphs": ["We thank the reviewers."]
+      }
+    ],
+    "qas": [
+      {
+        "question": "Which baselines are used?",
+        "question_id": "q1",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": false,
+              "extractive_spans": ["BERT", "RoBERTa"],
+              "yes_no": null,
+              "free_form_answer": "",
+              "evidence": ["We compare against BERT and RoBERTa baselines."],
+              "highlighted_evidence": []
+            },
+            "annotation_id": "a1",
+            "worker_id": "w1"
+          },
+          {
+            "answer": {
+              "unanswerable": false,
+              "extractive_spans": [],
+              "yes_no": null,
+              "free_form_answer": "BERT and RoBERTa",
+              "evidence": [
+                "We compare against BERT and RoBERTa baselines.",
+                "FLOAT SELECTED: Table 1: Results",
+                "A paragraph that is not in the paper."
+              ],
+              "highlighted_evidence": []
+            },
+            "annotation_id": "a2",
+            "worker_id": "w2"
+          }
+        ]
+      },
+      {
+        "question": "What hardware was used for training?",
+        "question_id": "q2",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": true,
+              "extractive_spans": [],
+              "yes_no": null,
+              "free_form_answer": "",
+              "evidence": [],
+              "highlighted_evidence": []
+            },
+            "annotation_id": "a3",
+            "worker_id": "w1"
+          }
+        ]
+      },
+      {
+        "question": "Does the model improve F1?",
+        "question_id": "q3",
+        "answers": [
+          {
+            "answer": {
+              "unanswerable": false,
+              "extractive_spans": [],
+              "yes_no": true,
+              "free_form_answer": "",
+              "evidence": ["Our model improves F1 by 2.4 points on the test set."],
+              "highlighted_evidence": []
+            },
+            "annotation_id": "a4",
+            "worker_id": "w3"
+          }
+        ]
+      }
+    ]
+  }
+}

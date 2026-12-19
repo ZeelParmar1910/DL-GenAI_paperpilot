@@ -10,3 +10,4 @@ __pycache__/
 data/uploads/*
 !data/uploads/.gitkeep
 *.egg-info/ 
+data/qasper/
