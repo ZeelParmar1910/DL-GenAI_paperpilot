@@ -65,8 +65,10 @@ and a comparison table they can export.
 - **Use here:** single-paper question answering and evidence evaluation.
 - **Limits:** it does not cover cross-paper comparison or summary quality, so the 12
   cross-paper tasks and their evidence are written and checked by the team.
-- **Licence:** **TO DECIDE / verify** on the dataset card before use (believed to be CC BY 4.0).
+- **Licence:** CC BY 4.0, as stated on the dataset card. Attribution is given in the report.
   No dataset copy is committed to the repository; a script downloads it.
+- **Access:** read from the official JSON release, because the Hugging Face loading script is
+  no longer supported by current versions of the `datasets` library.
 - **Uploaded PDFs:** stay on the user's machine and are excluded from Git.
 
 ## 6. Architecture
@@ -138,11 +140,12 @@ Targets are initial and will be confirmed after the v0.1 baseline results.
 
 | Release | Content | Date |
 |---|---|---|
-| v0.1 | Feasibility and baseline: QASPER import, passage schema, Baselines A and B, citation validator, first metrics | **TO DECIDE** |
-| v0.2 | Integrated end-to-end workflow: upload, retrieval, cited answers, evidence view, workspace | **TO DECIDE** |
-| v1.0 | Tested product and final evidence: all journeys tested, three-way comparison, usability review, report | **TO DECIDE** |
+| v0.1 | Feasibility and baseline: QASPER import, passage schema, Baselines A and B, citation validator, first metrics | Sun 27 Dec 2026 |
+| v0.2 | Integrated end-to-end workflow: upload, retrieval, cited answers, evidence view, workspace | Sun 3 Jan 2027 |
+| v1.0 | Tested product and final evidence: all journeys tested, three-way comparison, usability review, report | Fri 8 Jan 2027 |
 
-Each release has a short change log and a reproducible test run.
+Each release has a short change log and a reproducible test run. Feature freeze is Wed 6 Jan
+2027, and the final submission with report and presentation is Mon 11 Jan 2027.
 
 ## 11. Risks
 
